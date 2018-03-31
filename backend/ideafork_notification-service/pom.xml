@@ -20,6 +20,7 @@
         <ds.version>1.8.0</ds.version>
         <spring.version>4.1.7.RELEASE</spring.version>
         <failOnMissingWebXml>false</failOnMissingWebXml>
+        <!-- demo only: don't keep the jwt-secret in the pom.xml in production (e.g. use an environment variable or a secret store) -->
         <jwt.secret>30fba30612504d49f8dfcbe4be171d176afb9d17c0d43c283645fa262ea94054eea16c678db8be56739ee91a56cb99</jwt.secret>
     </properties>
 
